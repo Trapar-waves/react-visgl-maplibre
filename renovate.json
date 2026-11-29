@@ -1,4 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>Trapar-waves/renovate-config"]
+  "extends": ["github>Trapar-waves/renovate-config"],
+  "packageRules": [
+    {
+      "description": "luma.gl v10 目前只发布了 core/engine/shaders/graph 稳定版，webgl/webgpu/shadertools 仍停在 9.4.2（10.x 仅 alpha/beta），deck.gl 也只有 10.0.0-alpha.3，而 deck.gl 9.4.2 硬性声明 @luma.gl/* ^9.4.2。单包 major 会造成 luma 9/10 混装。等 deck.gl 与 luma.gl 整族 v10 稳定后删除本规则再升级。",
+      "matchPackageNames": ["@luma.gl/*"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    }
+  ]
 }
