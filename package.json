@@ -47,7 +47,7 @@
     "@loaders.gl/core": "^5.0.5",
     "@loaders.gl/csv": "^4.5.5",
     "@loaders.gl/tiles": "^5.0.5",
-    "@luma.gl/core": "^9.4.2",
+    "@luma.gl/core": "^10.0.0",
     "@luma.gl/webgl": "^9.4.2",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",

@@ -187,19 +187,19 @@ importers:
     dependencies:
       '@deck.gl/aggregation-layers':
         specifier: ^9.4.2
-        version: 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+        version: 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@deck.gl/core':
         specifier: ^9.4.2
-        version: 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+        version: 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@deck.gl/geo-layers':
         specifier: ^9.4.2
-        version: 9.4.2(363000ffdf6d5908821471b2a5fd4868)
+        version: 9.4.2(de5edd2574f36b35451a6ac0d5530aa2)
       '@deck.gl/mapbox':
         specifier: ^9.4.2
-        version: 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@math.gl/web-mercator@4.1.1)
+        version: 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@math.gl/web-mercator@4.1.1)
       '@deck.gl/react':
         specifier: ^9.4.2
-        version: 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@loaders.gl/3d-tiles':
         specifier: ^4.5.5
         version: 4.5.5(@loaders.gl/core@5.0.5)(texture-compressor@1.0.2)
@@ -213,11 +213,11 @@ importers:
         specifier: ^5.0.5
         version: 5.0.5(@loaders.gl/core@5.0.5)(brotli@1.3.3)(lz4js@0.2.0)(snappyjs@0.6.1)(texture-compressor@1.0.2)(zstd-codec@0.1.5)
       '@luma.gl/core':
-        specifier: ^9.4.2
-        version: 9.4.2
+        specifier: ^10.0.0
+        version: 10.0.0(apache-arrow@21.2.0)
       '@luma.gl/webgl':
         specifier: ^9.4.2
-        version: 9.4.2(@luma.gl/core@9.4.2)
+        version: 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       '@react-three/drei':
         specifier: ^10.7.9
         version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0))(@types/react@19.3.3)(@types/three@0.187.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0)
@@ -226,7 +226,7 @@ importers:
         version: 9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0)
       deck.gl:
         specifier: ^9.4.2
-        version: 9.4.2(@arcgis/core@4.34.8)(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@math.gl/web-mercator@4.1.1)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(texture-compressor@1.0.2)
+        version: 9.4.2(@arcgis/core@4.34.8)(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@math.gl/web-mercator@4.1.1)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(texture-compressor@1.0.2)
       maplibre-gl:
         specifier: ^6.21.0
         version: 6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
@@ -1111,6 +1111,9 @@ packages:
     peerDependencies:
       '@loaders.gl/core': ~4.5.0
 
+  '@luma.gl/core@10.0.0':
+    resolution: {integrity: sha512-t3Sks+E2GO6Asc4iUQvY1vuCJeaXPNw5O37GWkT6LTWPpOyXEl502uGn2iqxDo5WEQh8kR0LIGCwPPEO7jNG4g==}
+
   '@luma.gl/core@9.4.2':
     resolution: {integrity: sha512-VFol6FUSHQeYR40NrkCM/mkP5DX7aI8pcDewxI8DBjtrcP4+ZJiJwnxWZnsMBzM4RuuvmDoHkPWCxj6Ob9yo+w==}
 
@@ -1134,6 +1137,9 @@ packages:
       '@luma.gl/engine': ~9.4.0
       '@luma.gl/shadertools': ~9.4.0
       '@luma.gl/webgpu': ~9.4.0
+
+  '@luma.gl/shaders@10.0.0':
+    resolution: {integrity: sha512-w+fMvZ0HrQHgBOcSpPlU371m8IJAwh570objKmsLAwhVLIVr5GxC2KzoOaPFPxCsDMJV/BelDO+VzTumiB9DAA==}
 
   '@luma.gl/shadertools@9.4.2':
     resolution: {integrity: sha512-0/6pLZSfnQnvcWdYePKKSwVet+gFtAAnKeGXNfxpgp3I8E3WsF/SbD6oEzgU7jdnRqONwGsoACWNpQHO0zZvIQ==}
@@ -5362,45 +5368,45 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@deck.gl/aggregation-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@deck.gl/aggregation-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
       '@math.gl/core': 4.1.1
       '@math.gl/web-mercator': 4.1.1
       d3-hexbin: 0.2.2
 
-  '@deck.gl/aggregation-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@deck.gl/aggregation-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       '@math.gl/core': 4.1.1
       '@math.gl/web-mercator': 4.1.1
       d3-hexbin: 0.2.2
 
-  '@deck.gl/arcgis@9.4.2(@arcgis/core@4.34.8)(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2))':
+  '@deck.gl/arcgis@9.4.2(@arcgis/core@4.34.8)(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))':
     dependencies:
       '@arcgis/core': 4.34.8
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/webgl': 9.4.2(@luma.gl/core@9.4.2)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/webgl': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       esri-loader: 3.7.0
 
-  '@deck.gl/carto@9.4.2(5b02845bf8995c058e4c07d5d624c259)':
+  '@deck.gl/carto@9.4.2(3257996571e2f65b32a5ce1f8e97526a)':
     dependencies:
       '@carto/api-client': 0.5.34
-      '@deck.gl/aggregation-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/geo-layers': 9.4.2(b144e24315527faf4371bf97932557be)
-      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/aggregation-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/geo-layers': 9.4.2(d6b38a915ee5e526288008109fc86746)
+      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@loaders.gl/compression': 4.5.5(@loaders.gl/core@4.5.5)
       '@loaders.gl/core': 4.5.5
       '@loaders.gl/gis': 4.5.4(@loaders.gl/core@4.5.5)
@@ -5425,13 +5431,13 @@ snapshots:
       pbf: 3.3.0
       quadbin: 0.4.2
 
-  '@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
       '@loaders.gl/core': 4.5.5
       '@loaders.gl/images': 4.5.5(@loaders.gl/core@4.5.5)
       '@luma.gl/core': 9.4.2
       '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/gpgpu': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@luma.gl/gpgpu': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
       '@luma.gl/webgl': 9.4.2(@luma.gl/core@9.4.2)
       '@math.gl/core': 4.1.1
@@ -5447,50 +5453,30 @@ snapshots:
     transitivePeerDependencies:
       - '@luma.gl/webgpu'
 
-  '@deck.gl/extensions@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@deck.gl/extensions@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
+      '@luma.gl/webgl': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
+      '@math.gl/core': 4.1.1
+
+  '@deck.gl/extensions@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
+    dependencies:
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
       '@luma.gl/webgl': 9.4.2(@luma.gl/core@9.4.2)
       '@math.gl/core': 4.1.1
 
-  '@deck.gl/geo-layers@9.4.2(363000ffdf6d5908821471b2a5fd4868)':
+  '@deck.gl/geo-layers@9.4.2(d6b38a915ee5e526288008109fc86746)':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/mesh-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(texture-compressor@1.0.2)
-      '@loaders.gl/3d-tiles': 4.5.5(@loaders.gl/core@5.0.5)(texture-compressor@1.0.2)
-      '@loaders.gl/core': 5.0.5
-      '@loaders.gl/gis': 4.5.4(@loaders.gl/core@5.0.5)
-      '@loaders.gl/loader-utils': 4.5.5(@loaders.gl/core@5.0.5)
-      '@loaders.gl/mvt': 4.5.4(@loaders.gl/core@5.0.5)
-      '@loaders.gl/schema': 4.5.5
-      '@loaders.gl/terrain': 4.5.4(@loaders.gl/core@5.0.5)
-      '@loaders.gl/tiles': 4.5.5(@loaders.gl/core@5.0.5)
-      '@loaders.gl/wms': 4.5.4(@loaders.gl/core@5.0.5)
-      '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/gltf': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
-      '@math.gl/core': 4.1.1
-      '@math.gl/culling': 4.1.1
-      '@math.gl/web-mercator': 4.1.1
-      '@types/geojson': 7946.0.16
-      a5-js: 0.10.1
-      h3-js: 4.5.0
-      long: 3.2.0
-    transitivePeerDependencies:
-      - texture-compressor
-
-  '@deck.gl/geo-layers@9.4.2(b144e24315527faf4371bf97932557be)':
-    dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/mesh-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(texture-compressor@1.0.2)
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/mesh-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(texture-compressor@1.0.2)
       '@loaders.gl/3d-tiles': 4.5.5(@loaders.gl/core@4.5.5)(texture-compressor@1.0.2)
       '@loaders.gl/core': 4.5.5
       '@loaders.gl/gis': 4.5.4(@loaders.gl/core@4.5.5)
@@ -5501,8 +5487,8 @@ snapshots:
       '@loaders.gl/tiles': 4.5.5(@loaders.gl/core@4.5.5)
       '@loaders.gl/wms': 4.5.4(@loaders.gl/core@4.5.5)
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/gltf': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/gltf': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
       '@math.gl/core': 4.1.1
       '@math.gl/culling': 4.1.1
@@ -5514,27 +5500,56 @@ snapshots:
     transitivePeerDependencies:
       - texture-compressor
 
-  '@deck.gl/google-maps@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2))':
+  '@deck.gl/geo-layers@9.4.2(de5edd2574f36b35451a6ac0d5530aa2)':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/mesh-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(texture-compressor@1.0.2)
+      '@loaders.gl/3d-tiles': 4.5.5(@loaders.gl/core@5.0.5)(texture-compressor@1.0.2)
+      '@loaders.gl/core': 5.0.5
+      '@loaders.gl/gis': 4.5.4(@loaders.gl/core@5.0.5)
+      '@loaders.gl/loader-utils': 4.5.5(@loaders.gl/core@5.0.5)
+      '@loaders.gl/mvt': 4.5.4(@loaders.gl/core@5.0.5)
+      '@loaders.gl/schema': 4.5.5
+      '@loaders.gl/terrain': 4.5.4(@loaders.gl/core@5.0.5)
+      '@loaders.gl/tiles': 4.5.5(@loaders.gl/core@5.0.5)
+      '@loaders.gl/wms': 4.5.4(@loaders.gl/core@5.0.5)
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/gltf': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
+      '@math.gl/core': 4.1.1
+      '@math.gl/culling': 4.1.1
+      '@math.gl/web-mercator': 4.1.1
+      '@types/geojson': 7946.0.16
+      a5-js: 0.10.1
+      h3-js: 4.5.0
+      long: 3.2.0
+    transitivePeerDependencies:
+      - texture-compressor
+
+  '@deck.gl/google-maps@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))':
+    dependencies:
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/core': 9.4.2
-      '@luma.gl/webgl': 9.4.2(@luma.gl/core@9.4.2)
+      '@luma.gl/webgl': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       '@math.gl/core': 4.1.1
       '@types/google.maps': 3.66.9
 
-  '@deck.gl/json@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))':
+  '@deck.gl/json@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       jsep: 0.3.5
 
-  '@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@loaders.gl/core': 4.5.5
       '@loaders.gl/images': 4.5.5(@loaders.gl/core@4.5.5)
       '@loaders.gl/schema': 4.5.5
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
       '@mapbox/tiny-sdf': 2.3.0
       '@math.gl/core': 4.1.1
@@ -5543,15 +5558,15 @@ snapshots:
       '@types/geojson': 7946.0.16
       earcut: 2.2.4
 
-  '@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@loaders.gl/core': 5.0.5
       '@loaders.gl/images': 4.5.5(@loaders.gl/core@5.0.5)
       '@loaders.gl/schema': 4.5.5
-      '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       '@mapbox/tiny-sdf': 2.3.0
       '@math.gl/core': 4.1.1
       '@math.gl/polygon': 4.1.0
@@ -5559,54 +5574,69 @@ snapshots:
       '@types/geojson': 7946.0.16
       earcut: 2.2.4
 
-  '@deck.gl/mapbox@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@math.gl/web-mercator@4.1.1)':
+  '@deck.gl/mapbox@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@math.gl/web-mercator@4.1.1)':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@math.gl/web-mercator': 4.1.1
+
+  '@deck.gl/mapbox@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@math.gl/web-mercator@4.1.1)':
+    dependencies:
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/core': 9.4.2
       '@math.gl/web-mercator': 4.1.1
 
-  '@deck.gl/maplibre@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))':
+  '@deck.gl/maplibre@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@luma.gl/core': 9.4.2
       maplibre-gl: 6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
 
-  '@deck.gl/mesh-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(texture-compressor@1.0.2)':
+  '@deck.gl/mesh-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(texture-compressor@1.0.2)':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@loaders.gl/gltf': 4.5.5(@loaders.gl/core@4.5.5)(texture-compressor@1.0.2)
       '@loaders.gl/schema': 4.5.5
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/gltf': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/gltf': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
     transitivePeerDependencies:
       - '@loaders.gl/core'
       - texture-compressor
 
-  '@deck.gl/mesh-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@5.0.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(texture-compressor@1.0.2)':
+  '@deck.gl/mesh-layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@5.0.5)(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(texture-compressor@1.0.2)':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@loaders.gl/gltf': 4.5.5(@loaders.gl/core@5.0.5)(texture-compressor@1.0.2)
       '@loaders.gl/schema': 4.5.5
-      '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/gltf': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
-      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/gltf': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
     transitivePeerDependencies:
       - '@loaders.gl/core'
       - texture-compressor
 
-  '@deck.gl/react@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@deck.gl/react@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/widgets': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/widgets': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)':
+  '@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0))':
     dependencies:
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@floating-ui/dom': 1.8.0
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      preact: 10.29.8
+    transitivePeerDependencies:
+      - preact-render-to-string
+
+  '@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)':
+    dependencies:
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
       '@floating-ui/dom': 1.8.0
       '@luma.gl/core': 9.4.2
       preact: 10.29.8
@@ -6668,6 +6698,16 @@ snapshots:
       jszip: 3.10.2
       md5: 2.3.0
 
+  '@luma.gl/core@10.0.0(apache-arrow@21.2.0)':
+    dependencies:
+      '@luma.gl/shaders': 10.0.0(apache-arrow@21.2.0)
+      '@math.gl/core': 5.0.6(apache-arrow@21.2.0)
+      '@types/offscreencanvas': 2019.7.3
+      '@webgpu/types': 0.1.74
+      probe.gl: 5.0.0
+    transitivePeerDependencies:
+      - apache-arrow
+
   '@luma.gl/core@9.4.2':
     dependencies:
       '@math.gl/types': 4.1.0
@@ -6675,6 +6715,24 @@ snapshots:
       '@probe.gl/log': 4.1.2
       '@probe.gl/stats': 4.1.2
       '@types/offscreencanvas': 2019.7.3
+
+  '@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))':
+    dependencies:
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
+      '@math.gl/core': 4.1.1
+      '@math.gl/types': 4.1.1
+      '@probe.gl/log': 4.1.2
+      '@probe.gl/stats': 4.1.2
+
+  '@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))':
+    dependencies:
+      '@luma.gl/core': 9.4.2
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
+      '@math.gl/core': 4.1.1
+      '@math.gl/types': 4.1.1
+      '@probe.gl/log': 4.1.2
+      '@probe.gl/stats': 4.1.2
 
   '@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))':
     dependencies:
@@ -6685,26 +6743,48 @@ snapshots:
       '@probe.gl/log': 4.1.2
       '@probe.gl/stats': 4.1.2
 
-  '@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))':
+  '@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))':
+    dependencies:
+      '@loaders.gl/core': 4.4.5
+      '@loaders.gl/gltf': 4.4.5(@loaders.gl/core@4.4.5)
+      '@loaders.gl/textures': 4.4.5(@loaders.gl/core@4.4.5)
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
+      '@math.gl/core': 4.1.1
+
+  '@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))':
     dependencies:
       '@loaders.gl/core': 4.4.5
       '@loaders.gl/gltf': 4.4.5(@loaders.gl/core@4.4.5)
       '@loaders.gl/textures': 4.4.5(@loaders.gl/core@4.4.5)
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
       '@math.gl/core': 4.1.1
 
-  '@luma.gl/gpgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))':
+  '@luma.gl/gpgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))':
     dependencies:
       '@luma.gl/core': 9.4.2
       '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
       '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
-      '@luma.gl/webgpu': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/webgpu': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
       '@math.gl/core': 4.1.1
       '@math.gl/types': 4.1.1
       '@probe.gl/log': 4.1.2
       '@probe.gl/stats': 4.1.2
+
+  '@luma.gl/shaders@10.0.0(apache-arrow@21.2.0)':
+    dependencies:
+      '@math.gl/core': 5.0.6(apache-arrow@21.2.0)
+    transitivePeerDependencies:
+      - apache-arrow
+
+  '@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))':
+    dependencies:
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@math.gl/core': 4.1.1
+      '@math.gl/types': 4.1.1
 
   '@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)':
     dependencies:
@@ -6712,16 +6792,22 @@ snapshots:
       '@math.gl/core': 4.1.1
       '@math.gl/types': 4.1.1
 
+  '@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))':
+    dependencies:
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@math.gl/types': 4.1.0
+      '@probe.gl/env': 4.1.2
+
   '@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2)':
     dependencies:
       '@luma.gl/core': 9.4.2
       '@math.gl/types': 4.1.0
       '@probe.gl/env': 4.1.2
 
-  '@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))':
+  '@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))':
     dependencies:
-      '@luma.gl/core': 9.4.2
-      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@9.4.2)
+      '@luma.gl/core': 10.0.0(apache-arrow@21.2.0)
+      '@luma.gl/shadertools': 9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))
       '@probe.gl/env': 4.1.2
       '@webgpu/types': 0.1.74
 
@@ -8527,25 +8613,25 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
-  deck.gl@9.4.2(@arcgis/core@4.34.8)(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2))(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@math.gl/web-mercator@4.1.1)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(texture-compressor@1.0.2):
+  deck.gl@9.4.2(@arcgis/core@4.34.8)(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@math.gl/web-mercator@4.1.1)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(texture-compressor@1.0.2):
     dependencies:
-      '@deck.gl/aggregation-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/arcgis': 9.4.2(@arcgis/core@4.34.8)(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2))
-      '@deck.gl/carto': 9.4.2(5b02845bf8995c058e4c07d5d624c259)
-      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/geo-layers': 9.4.2(b144e24315527faf4371bf97932557be)
-      '@deck.gl/google-maps': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@luma.gl/webgl@9.4.2(@luma.gl/core@9.4.2))
-      '@deck.gl/json': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))
-      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))
-      '@deck.gl/mapbox': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(@math.gl/web-mercator@4.1.1)
-      '@deck.gl/maplibre': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
-      '@deck.gl/mesh-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/gltf@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2)))(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))(texture-compressor@1.0.2)
-      '@deck.gl/react': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@deck.gl/widgets': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))))(@luma.gl/core@9.4.2)
+      '@deck.gl/aggregation-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/layers@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/arcgis': 9.4.2(@arcgis/core@4.34.8)(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@deck.gl/carto': 9.4.2(3257996571e2f65b32a5ce1f8e97526a)
+      '@deck.gl/core': 9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/extensions': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/geo-layers': 9.4.2(d6b38a915ee5e526288008109fc86746)
+      '@deck.gl/google-maps': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@luma.gl/webgl@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
+      '@deck.gl/json': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))
+      '@deck.gl/layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))
+      '@deck.gl/mapbox': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(@math.gl/web-mercator@4.1.1)
+      '@deck.gl/maplibre': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)(maplibre-gl@6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)))
+      '@deck.gl/mesh-layers': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@loaders.gl/core@4.5.5)(@luma.gl/core@9.4.2)(@luma.gl/engine@9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/gltf@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/engine@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(texture-compressor@1.0.2)
+      '@deck.gl/react': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@deck.gl/widgets@9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@deck.gl/widgets': 9.4.2(@deck.gl/core@9.4.2(@luma.gl/webgpu@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0))(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))))(@luma.gl/core@9.4.2)
       '@loaders.gl/core': 4.5.5
       '@luma.gl/core': 9.4.2
-      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@9.4.2))
+      '@luma.gl/engine': 9.4.2(@luma.gl/core@9.4.2)(@luma.gl/shadertools@9.4.2(@luma.gl/core@10.0.0(apache-arrow@21.2.0)))
     optionalDependencies:
       '@arcgis/core': 4.34.8
       maplibre-gl: 6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
