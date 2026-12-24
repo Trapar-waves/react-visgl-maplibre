@@ -186,7 +186,7 @@ overrides:
   katex: 0.18.2
   domutils: 4.1.0
   css-what: 8.1.0
-  texture-compressor>image-size: 2.0.3
+  texture-compressor>image-size: 2.4.0
   '@loaders.gl/compression>fflate': 0.7.5
 
 importers:
@@ -3619,9 +3619,9 @@ packages:
     resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
     engines: {node: '>= 4'}
 
-  image-size@2.0.3:
-    resolution: {integrity: sha512-9BJAtVCBth+76NwqnEfWr3PiRnYhbquk6K/USuQ1GQajz5NgLzO7tNsnoNjHfO7LuftgkBf+CCH6j28hjMbIYQ==}
-    engines: {node: '>=18'}
+  image-size@2.4.0:
+    resolution: {integrity: sha512-eGePLgMFrKqI7uDdbn961p+yrb1UbpU2pB/918H+FEhUc9Vtsh59x7hfBN+oa0rpxeTo3tiNOmR5O47AWbWwTw==}
+    engines: {node: '>=22'}
     hasBin: true
 
   immediate@3.0.6:
@@ -9316,7 +9316,7 @@ snapshots:
 
   ignore@7.0.18: {}
 
-  image-size@2.0.3: {}
+  image-size@2.4.0: {}
 
   immediate@3.0.6: {}
 
@@ -10602,7 +10602,7 @@ snapshots:
   texture-compressor@1.0.2:
     dependencies:
       argparse: 1.0.10
-      image-size: 2.0.3
+      image-size: 2.4.0
 
   three-mesh-bvh@0.8.3(three@0.188.0):
     dependencies:
