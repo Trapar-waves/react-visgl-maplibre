@@ -15,7 +15,7 @@ overrides:
   domutils: 4.1.2
   css-what: 8.1.0
   "texture-compressor>image-size": 2.4.0
-  "@loaders.gl/compression>fflate": 0.7.5
+  "@loaders.gl/compression>fflate": 0.8.4
 
 allowBuilds:
   "@vaadin/vaadin-usage-statistics": false
